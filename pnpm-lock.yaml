@@ -192,8 +192,8 @@ importers:
         specifier: 9.6.1
         version: 9.6.1
       '@types/eslint-config-prettier':
-        specifier: ^6.11.3
-        version: 6.11.3
+        specifier: ^10.0.0
+        version: 10.1.8(eslint@10.16.0(jiti@2.7.0)(supports-color@5.5.0))
       '@types/node':
         specifier: ^26.1.1
         version: 26.6.11
@@ -673,8 +673,9 @@ packages:
   '@types/deep-eql@4.0.2':
     resolution: {integrity: sha512-c9h9dVVMigMPc4bwTvC5dxqtqJZwQPePsWjPlpSOnojbor6pGqdk541lfA7AqFQr5pB1BRdq0juY9db81BwyFw==}
 
-  '@types/eslint-config-prettier@6.11.3':
-    resolution: {integrity: sha512-3wXCiM8croUnhg9LdtZUJQwNcQYGWxxdOWDjPe1ykCqJFPVpzAKfs/2dgSoCtAvdPeaponcWPI7mPcGGp9dkKQ==}
+  '@types/eslint-config-prettier@10.1.8':
+    resolution: {integrity: sha512-6A3FBC0qx8eijTpXEoNdrGwWsle9f/N1k58GaH1FblB5EbQxRKdzDsoBDkqbx9MEUNqjUUUjHGpZVscpRR90zQ==}
+    deprecated: This is a stub types definition. eslint-config-prettier provides its own type definitions, so you do not need this installed.
 
   '@types/eslint@9.6.1':
     resolution: {integrity: sha512-FXx2pKgId/WyYo2jXw63kk7/+TY7u7AziEJxJAnSFzHlqTAS3Ync6SvgYAN/k4/PQpnnVuzoMuVnByKK2qp0ag==}
@@ -2113,7 +2114,11 @@ snapshots:
 
   '@types/deep-eql@4.0.2': {}
 
-  '@types/eslint-config-prettier@6.11.3': {}
+  '@types/eslint-config-prettier@10.1.8(eslint@10.16.0(jiti@2.7.0)(supports-color@5.5.0))':
+    dependencies:
+      eslint-config-prettier: 10.1.9(eslint@10.16.0(jiti@2.7.0)(supports-color@5.5.0))
+    transitivePeerDependencies:
+      - eslint
 
   '@types/eslint@9.6.1':
     dependencies:
